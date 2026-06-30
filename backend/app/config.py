@@ -6,7 +6,7 @@ class Settings(BaseSettings):
     SUPABASE_ANON_KEY: str = ""
     GEMINI_API_KEY: str = ""
     ENVIRONMENT: str = "development"
-    ALLOWED_ORIGINS: str = "http://localhost:5173"
+    ALLOWED_ORIGINS: str = "*"
     MAX_IMAGE_SIZE_MB: int = 5
 
     class Config:
